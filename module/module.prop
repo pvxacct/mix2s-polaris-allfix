@@ -1,0 +1,6 @@
+id=polaris-allfix
+name=MIX 2S All-Fix (WiFi/BT/Vibrator)
+version=1.3.0
+versionCode=4
+author=polaris-allfix contributors
+description=Single systemless fix for Xiaomi MIX 2S (polaris): modem/WiFi SELinux rules, Bluetooth timer clock/scheduler fix (v4) and vibrator sysfs permissions. KernelSU/BakaSU only; no Magisk.

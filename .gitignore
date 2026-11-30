@@ -1,0 +1,21 @@
+# Build outputs
+/build/
+/dist/
+/release/
+
+# Local firmware and extracted binaries
+/input/
+*.so
+*.img
+*.zip
+*.gz
+*.br
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
